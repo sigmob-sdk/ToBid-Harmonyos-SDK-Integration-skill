@@ -1,0 +1,4 @@
+interface:
+  display_name: "ToBid 聚合 SDK 接入"
+  short_description: "核对接入条件，按文档和 Demo 完成鸿蒙广告集成与 ArkTS 校验"
+  default_prompt: "使用 $tobid-harmonyos-sdk-integration，先核对我的 AppId、广告位和渠道配置，再完成 HarmonyOS 聚合广告接入并检查 ArkTS 代码。"
